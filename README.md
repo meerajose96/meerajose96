@@ -32,6 +32,21 @@ I have a strong interest in data analysis, business intelligence and data visual
 - Data Validation & Quality Assurance
 - Process Improvement
 
+## 📂 Featured Projects
+
+Explore some of my data analytics projects:
+
+### 📊 Excel
+**Hotel Revenue & Booking Analytics Dashboard**
+- Analysed hotel revenue, bookings and guest trends.
+- Developed an interactive Excel dashboard with key performance indicators.
+
+### 📈 Power BI
+**Project Management Dashboard**
+- Analysed project milestones, financial progress and project risks.
+- Developed interactive dashboards with drill-through and dynamic reporting.
+
+[View All Projects](https://github.com/meerajose96?tab=repositories)
 <!--
 **meerajose96/meerajose96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
