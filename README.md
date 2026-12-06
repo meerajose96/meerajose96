@@ -1,4 +1,4 @@
-## Hi, I'm Meera Jose! 👋
+## 👋 Hi, I'm Meera Jose
 
 ### Data Analyst | Finance professional | Excel | Power BI | SQL | Tableau | Python
 
@@ -15,6 +15,12 @@ I have a strong interest in data analysis, business intelligence and data visual
 - 📈 Skilled in developing interactive dashboards and reports
 - 🛠️ Tools: Excel, Power BI, SQL, Tableau and Python
 - 🎯 Passionate about transforming data into actionable insights
+
+## 🎓 Education
+
+- **MSc – Data Science and Business Analytics** | University of Plymouth (2022–2023)
+- **MBA – Finance and Systems** | LEAD College of Management (2018–2020)
+- **BCom – Computer Applications** | Yuvakshetra Institute of Management Studies (2014–2017)
 
 ## 💼 Work Experience
 
@@ -45,21 +51,6 @@ I have a strong interest in data analysis, business intelligence and data visual
 - Processed mutual fund transactions and performed accrual checks.
 - Analysed variances and supported financial reporting and reconciliations.
 
-## 🛠️ Skills & Expertise
-
-**Data Analytics & Business Intelligence**
-- Microsoft Excel, SQL, Python
-- Power BI, Tableau, DAX
-- Data Modelling & Visualisation
-
-**Finance & Accounting**
-- Account Reconciliation
-- Financial Reporting & Analysis
-
-**Business & Reporting**
-- KPI Reporting & Performance Analysis
-- Data Validation & Quality Assurance
-- Process Improvement
 
 ## 📂 Featured Projects
 
@@ -77,11 +68,27 @@ Explore some of my data analytics projects:
 
 [View All Projects](https://github.com/meerajose96?tab=repositories)
 
-## 🎓 Education
+## 🛠️ Skills & Expertise
 
-- **MSc – Data Science and Business Analytics** | University of Plymouth (2022–2023)
-- **MBA – Finance and Systems** | LEAD College of Management (2018–2020)
-- **BCom – Computer Applications** | Yuvakshetra Institute of Management Studies (2014–2017)
+**Data Analytics & Business Intelligence**
+- Microsoft Excel, SQL, Python
+- Power BI, Tableau, DAX
+- Data Modelling & Visualisation
+
+**Finance & Accounting**
+- Account Reconciliation
+- Financial Reporting & Analysis
+
+**Business & Reporting**
+- KPI Reporting & Performance Analysis
+- Data Validation & Quality Assurance
+- Process Improvement
+
+## 🎯 Interests
+📊 Data Analytics & Dashboard Design
+📈 Data-Driven Decision Making
+🎬 Movies & 🎒 Traveling
+
 
 ## 📫 Let's Connect
 
