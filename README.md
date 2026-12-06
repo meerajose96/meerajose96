@@ -56,17 +56,23 @@ I have a strong interest in data analysis, business intelligence and data visual
 
 Explore some of my data analytics projects:
 
-### 📊 Excel
-**Hotel Revenue & Booking Analytics Dashboard**
-- Analysed hotel revenue, bookings and guest trends.
-- Developed an interactive Excel dashboard with key performance indicators.
+### 🏨 Hotel Revenue & Booking Analytics Dashboard — Excel
 
-### 📈 Power BI
-**Project Management Dashboard**
-- Analysed project milestones, financial progress and project risks.
-- Developed interactive dashboards with drill-through and dynamic reporting.
+An interactive Excel dashboard analysing hotel revenue, bookings, guest profiles and business performance.
 
-[View All Projects](https://github.com/meerajose96?tab=repositories)
+[🔗 View Project](https://github.com/meerajose96/hotel-revenue-booking-analytics-excel-dashboard)
+
+### 📈 Project Management Dashboard — Power BI
+
+An interactive dashboard analysing project progress, financial performance, milestones and risks.
+
+[🔗 View Project](https://github.com/meerajose96/project_management_powerbi_project)
+
+### ⚽ Premier League ETL Project — Python, SQL & Power BI
+
+An end-to-end ETL project involving data extraction, transformation and loading using SQL, Python and Databricks.
+
+[🔗 View Project](https://github.com/meerajose96/premier-league-etl-project)
 
 ## 🛠️ Skills & Expertise
 
