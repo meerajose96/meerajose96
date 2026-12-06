@@ -108,7 +108,7 @@ I'm open to connecting with professionals and exploring opportunities in Finance
 - 📱 **Phone:** +91 7902280596
 - 💼 **LinkedIn:** [Meera Jose](https://www.linkedin.com/in/meerajose96/)
 - 💻 **GitHub:** [meerajose96](https://github.com/meerajose96)
-- 📄 **Resume:** [Download My Resume](meerajose96/Meera_Jose_Data_Analyst_Resume.pdf)
+- 📄 **Resume:** [Download My Resume](https://github.com/meerajose96/meerajose96/raw/refs/heads/main/resume/Meera_Jose_Data_Analyst_Resume.pdf)
 - 📍 **Location:** Kerala, India
 ---
 
