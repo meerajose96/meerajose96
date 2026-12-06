@@ -92,6 +92,11 @@ I'm open to connecting with professionals and exploring opportunities in Finance
 - 📱 **Phone:** +91 7902280596
 - 💻 **GitHub:** [meerajose96](https://github.com/meerajose96)
 - 📍 **Location:** Kerala, India
+---
+
+### ⭐ Thank you for visiting my profile!
+
+Feel free to explore my projects and connect with me.
 <!--
 **meerajose96/meerajose96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
