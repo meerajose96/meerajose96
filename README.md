@@ -104,10 +104,11 @@ An end-to-end ETL project involving data extraction, transformation and loading 
 
 I'm open to connecting with professionals and exploring opportunities in Finance, Data Analytics and Business Intelligence.
 
-- 💼 **LinkedIn:** [Meera Jose](https://www.linkedin.com/in/meerajose96/)
 - 📧 **Email:** [meeramariejose@gmail.com](mailto:meeramariejose@gmail.com)
 - 📱 **Phone:** +91 7902280596
+- 💼 **LinkedIn:** [Meera Jose](https://www.linkedin.com/in/meerajose96/)
 - 💻 **GitHub:** [meerajose96](https://github.com/meerajose96)
+- 📄 **Resume:** [Download My Resume](resume/Meera_Jose_Data_Analyst_Resume.pdf)
 - 📍 **Location:** Kerala, India
 ---
 
