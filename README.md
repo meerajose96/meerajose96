@@ -78,8 +78,10 @@ An end-to-end ETL project involving data extraction, transformation and loading 
 
 **Data Analytics & Business Intelligence**
 - Microsoft Excel, SQL, Python
-- Power BI, Tableau, DAX
+- Power BI, Tableau, DAX, Databricks
+- Data Cleaning & Transformation
 - Data Modelling & Visualisation
+- ETL Workflows
 
 **Finance & Accounting**
 - Account Reconciliation
