@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hi, I'm Meera Jose! 👋
+
+### Data Analyst | Finance professional | Excel | Power BI | SQL | Tableau | Python
+
+**Transforming Data into Meaningful Business Insights**
 
 <!--
 **meerajose96/meerajose96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
