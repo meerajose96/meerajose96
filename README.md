@@ -13,7 +13,7 @@ I have a strong interest in data analysis, business intelligence and data visual
 - 📊 Interested in Data Analytics and Business Intelligence
 - 💼 Background in Finance and Accounting
 - 📈 Skilled in developing interactive dashboards and reports
-- 🛠️ Tools: Excel, Power BI, SQL, Tableau and Python
+- 🛠️ Tools: Excel, Power BI, SQL, Tableau, Python and Databricks
 - 🎯 Passionate about transforming data into actionable insights
 
 ## 🎓 Education
@@ -93,9 +93,11 @@ An end-to-end ETL project involving data extraction, transformation and loading 
 - Process Improvement
 
 ## 🎯 Interests
-📊 Data Analytics & Dashboard Design
-📈 Data-Driven Decision Making
-🎬 Movies & 🎒 Traveling
+
+- 📊 Data Analytics & Dashboard Design
+- 📈 Data-Driven Decision Making
+- 🎬 Movies
+- 🎒 Travelling
 
 
 ## 📫 Let's Connect
