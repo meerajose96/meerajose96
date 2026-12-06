@@ -16,6 +16,35 @@ I have a strong interest in data analysis, business intelligence and data visual
 - 🛠️ Tools: Excel, Power BI, SQL, Tableau and Python
 - 🎯 Passionate about transforming data into actionable insights
 
+## 💼 Work Experience
+
+### Data Analytics Trainee | Rows & Columns
+*June 2026 – Present | Kochi, India*
+- Perform data cleaning, transformation and analysis using SQL, Python and Excel.
+- Develop interactive dashboards and reports using Power BI and Tableau.
+- Work on ETL workflows and data integration using Databricks.
+- Deliver end-to-end analytics projects to generate actionable business insights.
+
+### Finance Administrator | Copthorne Tara Hotel
+*April 2025 – April 2026 | London, UK*
+- Managed financial reconciliations, invoice processing and cash/bank operations.
+- Investigated discrepancies, reviewed supplier statements and supported financial reporting and audits.
+
+### Finance Assistant | Copthorne Hotel Plymouth
+*July 2024 – March 2025 | Plymouth, UK*
+- Prepared banking reports, settlement journals and financial reconciliations.
+- Performed float checks, investigated discrepancies and maintained audit documentation.
+
+### Team Member | NEXT Retail LTD
+*May 2023 – March 2025 | Plymouth, UK*
+- Handled cash transactions and supported stock and inventory operations.
+- Monitored and reported operational discrepancies.
+
+### Financial Analyst | State Street HCL Services (Remote)
+*April 2021 – July 2022 | Coimbatore, India*
+- Processed mutual fund transactions and performed accrual checks.
+- Analysed variances and supported financial reporting and reconciliations.
+
 ## 🛠️ Skills & Expertise
 
 **Data Analytics & Business Intelligence**
