@@ -47,6 +47,12 @@ Explore some of my data analytics projects:
 - Developed interactive dashboards with drill-through and dynamic reporting.
 
 [View All Projects](https://github.com/meerajose96?tab=repositories)
+
+## 🎓 Education
+
+- **MSc – Data Science and Business Analytics** | University of Plymouth (2022–2023)
+- **MBA – Finance and Systems** | LEAD College of Management (2018–2020)
+- **BCom – Computer Applications** | Yuvakshetra Institute of Management Studies (2014–2017)
 <!--
 **meerajose96/meerajose96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
