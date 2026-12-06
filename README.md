@@ -53,6 +53,16 @@ Explore some of my data analytics projects:
 - **MSc – Data Science and Business Analytics** | University of Plymouth (2022–2023)
 - **MBA – Finance and Systems** | LEAD College of Management (2018–2020)
 - **BCom – Computer Applications** | Yuvakshetra Institute of Management Studies (2014–2017)
+
+## 📫 Let's Connect
+
+I'm open to connecting with professionals and exploring opportunities in Finance, Data Analytics and Business Intelligence.
+
+- 💼 **LinkedIn:** [Meera Jose](https://www.linkedin.com/in/meerajose96/)
+- 📧 **Email:** [meeramariejose@gmail.com](mailto:meeramariejose@gmail.com)
+- 📱 **Phone:** +91 7902280596
+- 💻 **GitHub:** [meerajose96](https://github.com/meerajose96)
+- 📍 **Location:** Kerala, India
 <!--
 **meerajose96/meerajose96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
