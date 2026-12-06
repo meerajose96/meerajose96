@@ -4,6 +4,18 @@
 
 **Transforming Data into Meaningful Business Insights**
 
+## 👩‍💻 About Me
+
+I'm a finance and data analytics professional with an MBA in Finance and Systems and an MSc in Data Science and Business Analytics.
+
+I have a strong interest in data analysis, business intelligence and data visualisation, with a focus on transforming complex data into meaningful insights that support informed business decisions.
+
+- 📊 Interested in Data Analytics and Business Intelligence
+- 💼 Background in Finance and Accounting
+- 📈 Skilled in developing interactive dashboards and reports
+- 🛠️ Tools: Excel, Power BI, SQL, Tableau and Python
+- 🎯 Passionate about transforming data into actionable insights
+
 <!--
 **meerajose96/meerajose96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
