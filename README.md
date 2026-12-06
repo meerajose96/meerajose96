@@ -16,6 +16,22 @@ I have a strong interest in data analysis, business intelligence and data visual
 - 🛠️ Tools: Excel, Power BI, SQL, Tableau and Python
 - 🎯 Passionate about transforming data into actionable insights
 
+## 🛠️ Skills & Expertise
+
+**Data Analytics & Business Intelligence**
+- Microsoft Excel, SQL, Python
+- Power BI, Tableau, DAX
+- Data Modelling & Visualisation
+
+**Finance & Accounting**
+- Account Reconciliation
+- Financial Reporting & Analysis
+
+**Business & Reporting**
+- KPI Reporting & Performance Analysis
+- Data Validation & Quality Assurance
+- Process Improvement
+
 <!--
 **meerajose96/meerajose96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
